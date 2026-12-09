@@ -1,0 +1,5 @@
+# El backlog es una tabla a la que cada rama añade filas al final: dos ramas que añaden
+# a la vez chocan en git aunque no se pisen. Con «union», la fusión se queda con las filas
+# de las dos. Caveat: si una rama borra una fila y otra añade al lado, la borrada puede
+# volver; tras fusionar main en una rama, se lee el diff de este archivo.
+_desarrollo/backlog.md merge=union

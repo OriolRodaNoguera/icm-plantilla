@@ -1,0 +1,11 @@
+.DS_Store
+.claude/settings.local.json
+.claude/worktrees/
+.venv/
+__pycache__/
+*.pyc
+_shared/credentials/*
+!_shared/credentials/README.md
+
+# logs de ejecución de etapas
+**/output/*/ejecucion.log
